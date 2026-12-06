@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.preview/
+preview/
+*.npy
+分层PNG/
+.DS_Store
